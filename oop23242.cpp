@@ -51,7 +51,7 @@ class CanBo{
 		
 		//display
 		virtual void display() {
-			cout << "Ho ten: " << hoTen << ",Don vi: " << donVi << ",He so luong: " << heSoLuong << endl; 
+			cout << "Ho ten: " << hoTen << ",Don vi: " << donVi << ",He so luong: " << heSoLuong; 
 		}
 		
 		//destructor
@@ -102,10 +102,69 @@ class CanBo{
 			cin >> heSoLuong;
 		}
 };
+class CanBoGiangDay:public CanBo {
+	private:
+		float heSoChucVu;
+		int namBatDauCongTac;
+	public:
+		//setters
+		float setHeSoChucVu(float heSoChucVu) {
+			this->heSoChucVu = heSoChucVu;
+		}
+		int setNamBatDauCongTac(float namBatDauCongTac) {
+			this->namBatDauCongTac = namBatDauCongTac;
+		}
+		//getters
+		float getHeSoChucVu() {
+			return heSoChucVu;
+		}
+		int getNamBatDauCongTac() {
+			return namBatDauCongTac;
+		}
+		//constructor
+		CanBoGiangDay() {
+			heSoChucVu = 4.0;
+			namBatDauCongTac = 2023;
+		}
+		//destructor
+		~CanBoGiangDay() {}
+		//salary
+		double getSalary() {
+			int currentYear = 2025;
+			int namBatDau = getNamBatDauCongTac();
+			int namCongTac = currentYear - namBatDau;
+			double heSoPhuCapThamNien = 0.0;
+			if(namCongTac < 5) {
+				heSoPhuCapThamNien = 0;
+			} else if(namCongTac >= 5 && namCongTac < 15) {
+				heSoPhuCapThamNien = 0.1;
+			} else if(namCongTac >= 15 && namCongTac < 25) {
+			    heSoPhuCapThamNien = 0.2;
+			} else if(namCongTac >= 25) {
+				heSoPhuCapThamNien = 0.3;
+			}
+			return 1800000 * (getHeSoLuong() + heSoChucVu + heSoPhuCapThamNien);
+		}
+		//input
+		void input() override{
+			CanBo::input();
+			cout << "Nhap he so chuc vu " << endl;
+			cin >> heSoChucVu;
+			cout << "Nhap nam bat dau cong tac" << endl;
+			cin >> namBatDauCongTac;
+		}
+		//display
+		void display() override{
+			CanBo::display();
+			cout << ",He So Chuc Vu " << heSoChucVu << ",So nam cong tac " <<  2025 - namBatDauCongTac
+			<< ",Luong " << getSalary() << endl;
+		}
+};
 int main() {
-	CanBo x;
-    vector<CanBo>ve;
-    int n;
+	CanBoGiangDay x;
+    vector<CanBoGiangDay>ve;
+    //Yeu cau 1
+	int n;
     cout << "Nhap so luong can bo can nhap thong tin" << endl;
     cin >> n;
     
@@ -113,10 +172,28 @@ int main() {
     	x.input();
         ve.push_back(x);
 	}
+	
+	//Yeu cau 2
+	cout << "Danh sach can bo" << endl;
 	sort(ve.begin(),ve.end());
     for(size_t i = 0;i < ve.size();i++) {
     	ve[i].display();
 	}
+	
+	//Yeu cau 3
+	cout << "Danh sach can bo co so nam phuc vu it nhat" << endl;
+	int min_year = 1000;
+	for(size_t i = 0;i < ve.size();i++) {
+		if( ( 2025 - ve[i].getNamBatDauCongTac() ) < min_year) {
+			min_year = 2025 - ve[i].getNamBatDauCongTac();
+		}
+	}
+	for(size_t i = 0;i < ve.size();i++) {
+		if( ( 2025 - ve[i].getNamBatDauCongTac() ) == min_year ) {
+			ve[i].display();
+		}
+	} 
+	
 	
 	
 	return 0;
