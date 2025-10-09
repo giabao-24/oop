@@ -22,6 +22,7 @@ int main() {
   for(auto a : mp) {
     cout << a.first << " " << a.second << endl; 
   } */
+ /*
   map<char,int>mp;
   string s;
   cout << "Nhap s" << endl;
@@ -31,7 +32,18 @@ int main() {
   }
   for(auto a : mp) {
     cout << a.first << " " << a.second << endl;
-  } 
+  } */
+
+  map<string,int>mp;
+  string s,word;
+  getline(cin,s);
+  stringstream ss(s);
+  while(ss >> word) {
+     mp[word]++;
+  }
+  for(auto a : mp) {
+    cout << a.first << " " << a.second << endl;
+  }
 
   return 0;
 }
