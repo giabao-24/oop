@@ -1,0 +1,24 @@
+#include<iostream>
+#include<map>
+using namespace std;
+int main() {
+  /*dùng map để thống kê số lần xuất hiện trong mảng
+  example: 1 1 3 2 4 4
+  output:1 2 3 1 2 1 4 2
+  map<int,int>mp;
+  int n;
+  cout << "Nhap n" << endl;
+  cin >> n;
+  int a[n];
+  for(int i = 0;i < n;i++) {
+    cin >> a[i];
+  }
+  for(int i = 0;i < n;i++) {
+    mp[a[i]]++;
+  }
+  for(auto a : mp) {
+    cout << a.first << " " << a.second << endl; 
+  } */
+
+  return 0;
+}
