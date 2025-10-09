@@ -34,6 +34,7 @@ int main() {
     cout << a.first << " " << a.second << endl;
   } */
 
+  /* 
   map<string,int>mp;
   string s,word;
   getline(cin,s);
@@ -43,6 +44,26 @@ int main() {
   }
   for(auto a : mp) {
     cout << a.first << " " << a.second << endl;
+  } */
+
+  map<int,int>mp;
+  int n;
+  cin >> n;
+  int a[n];
+  for(int i = 0;i < n;i++) {
+    cin >> a[i];
+    mp[a[i]]++;
+  }
+  int max = 0;
+  for(auto a : mp) {
+    if(a.second > max) {
+       max = a.second;
+    }
+  }
+  for(auto a : mp) {
+    if(a.second == max) {
+      cout << a.first << " " << a.second << endl;
+    }
   }
 
   return 0;
