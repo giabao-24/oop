@@ -45,7 +45,7 @@ int main() {
   for(auto a : mp) {
     cout << a.first << " " << a.second << endl;
   } */
-
+ /*
   map<int,int>mp;
   int n;
   cin >> n;
@@ -64,7 +64,24 @@ int main() {
     if(a.second == max) {
       cout << a.first << " " << a.second << endl;
     }
+  } */
+  
+  //Check anagram string
+  map<char,int>mp1;
+  map<char,int>mp2;
+  string s1,s2;
+  getline(cin,s1);
+  getline(cin,s2);
+  for(char i = 0;i < s1.size();i++) {
+    mp1[s1[i]]++;
   }
-
+  for(char i = 0;i < s2.size();i++) {
+    mp2[s1[i]]++;
+  }
+  if(mp1 == mp2) {
+    cout << "Yes" << endl;
+  } else {
+    cout << "No" << endl;
+  }
   return 0;
 }
