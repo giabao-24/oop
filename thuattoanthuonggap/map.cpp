@@ -66,6 +66,7 @@ int main() {
     }
   } */
   
+  /*
   //Check anagram string
   map<char,int>mp1;
   map<char,int>mp2;
@@ -83,5 +84,5 @@ int main() {
   } else {
     cout << "No" << endl;
   }
-  return 0;
+  return 0; */
 }
