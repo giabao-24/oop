@@ -11,7 +11,7 @@ int main() {
     }
     cout << "--------" << endl;
     for(auto c : se) {
-       cout << c << endl;
+       cout << c << endl;a
     } */
 
 

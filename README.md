@@ -1,3 +1,1 @@
--)Repo này để giúp cho các thành viên trong nhóm học hỏi và trao đổi kiến thức với nhau về lập trình hướng đối tượng.
--)Các kiến thức về OOP kể cả lý thuyết lẫn thực hành các thành viên đều nên update lên đây để đến khi cần thì xem lại và cũng để người khác học hỏi + sửa chữa lỗi sai khi có sai sót.
-...
+
