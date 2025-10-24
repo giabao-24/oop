@@ -7,6 +7,7 @@ class myDate{
 	private:
 		int ngay, thang, nam;
 	public:
+		//constructor
 		myDate(){
 			ngay = 15;
 			thang = 01;
@@ -17,6 +18,7 @@ class myDate{
 			thang = t;
 			nam = n;
 		}
+		//setters
 		void setNgay(int d){
 		 ngay = d; 
 		 }
@@ -26,6 +28,7 @@ class myDate{
 		void setNam(int n){ 
 		nam = n; 
 		 }
+		//input
 		void inputDate(){
 			cout<<"\n Nhap ngay: ";
 			cin>>ngay;
@@ -34,9 +37,11 @@ class myDate{
 			cout<<"\n Nhap nam: ";
 			cin>>nam;
 		}
+		//display
 		void displayDate(){
 			cout<<ngay<<"/"<<thang<<"/"<<nam<<endl;
 		}
+		//compare operator
 		bool operator>(const myDate& date){
 			if(nam > date.nam)
 				return true;
@@ -50,6 +55,7 @@ class myDate{
 				return true;
 			return false;
 		}
+		//getters
 		int getnam(){
 			return nam;
 		}
@@ -67,6 +73,7 @@ class Person : public myDate{
 		string address;
 		string phone;
 	public:
+		//constructor
 		Person() : myDate(){
 			name = "";
 			address = "";
@@ -77,6 +84,7 @@ class Person : public myDate{
 			address = a;
 			phone = p;
 		}
+		//input
 		void inputPerson(){
 			inputDate();
 			cin.ignore();
@@ -87,6 +95,10 @@ class Person : public myDate{
 			cout<<"\n Nhap sdt: ";
 			getline(cin, phone);
 		}
+		//display 
+		/*Đoạn này phải bỏ kế thừa vào,tức là hiển
+		 thị ngay-thang-nam của class MyDate luôn*/
+		    
 		void displayPerson(){
 			cout<<"\n Ten: "<<name<<endl;
 			cout<<"\n Ngay sinh: ";
@@ -94,9 +106,11 @@ class Person : public myDate{
 			cout<<"\n Dia chi: "<<address<<endl;
 			cout<<"So dien thoai: "<<phone<<endl;
 		}
+		//setters
 		void setName(string n) { name = n; }
 		void setAddress(string a) { address = a; }
 		void setPhone(string p) { phone = p; }
+		//getters
 		string getName() const { return name; }
 		string getAddress() const { return address; }
 		string getPhone() const { return phone; }
