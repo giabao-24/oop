@@ -128,6 +128,7 @@ int main() {
 	vector<Student>ve;
 	Student x;
 	int n;
+	string ndt;
 	//yeu cau 1
 	cout << "Nhap n" << endl;
 	cin >> n;
@@ -176,8 +177,18 @@ int main() {
 		cout << setprecision(2) << fixed << (float) sumAge / count << endl;
 	}
 	//yeu cau 5
-	
-	
+	cout << "Nhap ten nganh dao tao" << endl;
+	cin.ignore();
+	getline(cin,ndt);
+	for(size_t i = 0;i < ve.size();i++) {
+     if(ve[i].getMajor() == ndt) {
+			ve.erase(ve.begin() + i);
+		 }
+	}
+	cout << "Danh sach moi" << endl;
+	for(auto c : ve) {
+		c.output();
+	}
 	
 	return 0;
 }
