@@ -130,6 +130,8 @@ int main() {
 	int n;
 	string ndt;
 	//yeu cau 1
+	cout << "Yeu cau 1" << endl;
+
 	cout << "Nhap n" << endl;
 	cin >> n;
 	if(n > 50) {
@@ -141,12 +143,16 @@ int main() {
 		ve.push_back(x);
 	  }
 	}
+
 	//yeu cau 2
+	cout << "Yeu cau 2" << endl;
 	sort(ve.begin(),ve.end());
 	for(auto c : ve) {
 		c.output();
 	}
+
 	//yeu cau 3
+	cout << "Yeu cau 3" << endl;
 	float highestGpa = 0.0;
 	for(size_t i = 0;i < ve.size();i++) {
 		if(ve[i].getGpa() > highestGpa) {
@@ -158,7 +164,9 @@ int main() {
 			ve[i].output();
 		}
 	}
+
 	//yeu cau 4
+	cout << "Yeu cau 4";
 	bool check = false;
 	int count = 0;
 	int sumAge = 0;
@@ -176,6 +184,7 @@ int main() {
 		cout << "Tuoi trung binh sinh vien xep loai dat" << endl;
 		cout << setprecision(2) << fixed << (float) sumAge / count << endl;
 	}
+	
 	//yeu cau 5
 	cout << "Nhap ten nganh dao tao" << endl;
 	cin.ignore();
