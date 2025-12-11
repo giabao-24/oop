@@ -70,7 +70,7 @@ class dienThoai:public Hang {
 			return x.get_giaBan() > y.get_giaBan();
 		}
 		//constructor
-		dienThoai(string mau_dien_thoai,string hang_san_xuat,int thoi_gian_bao_hanh) {
+		dienThoai(string mau_dien_thoai,string hang_san_xuat,int thoi_gian_bao_hanh,string ma_hang,long long so_luong,long long gia_ban):Hang(ma_hang,so_luong,gia_ban) {
 			this->mauDienThoai = mau_dien_thoai;
 			this->hangSanXuat = hang_san_xuat;
 			this->thoiGianBaoHanh = thoi_gian_bao_hanh;
@@ -106,6 +106,7 @@ class dienThoai:public Hang {
         }
 		//output4
 		void output() override {
+			Hang::output();
 		  cout << ",Mau dien thoai: " << mauDienThoai << ",Hang san xuat: " << hangSanXuat << ",So luong: "
 		  << Hang::get_soLuong() << ",Gia ban" << Hang::get_giaBan() << ",Thoi gian bao hanh: " << thoiGianBaoHanh <<  endl;
 		}

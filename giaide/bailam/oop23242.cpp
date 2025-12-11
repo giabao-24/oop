@@ -20,6 +20,12 @@ class CanBo{
 			donVi = "Cuc Y Te";
 			heSoLuong = 3.0;
 		}
+		CanBo(string maCanBo,string hoTen,string donVi,float heSoLuong) {
+      this -> maCanBo = maCanBo;
+			this->hoTen = hoTen;
+			this->donVi = donVi;
+			this->heSoLuong = heSoLuong;
+		}
 		
 		//getters
 		string getMaCanBo() {
@@ -107,6 +113,11 @@ class CanBoGiangDay:public CanBo {
 		float heSoChucVu;
 		int namBatDauCongTac;
 	public:
+	  //constructor
+		CanBoGiangDay(float heSoChucVu,int namBatDauCongTac,string maCanBo,string hoTen,string donVi,float heSoLuong):CanBo(maCanBo,hoTen,donVi,heSoLuong) {
+			this->heSoChucVu = heSoChucVu;
+		  this->namBatDauCongTac = namBatDauCongTac;
+		}
 		//setters
 		float setHeSoChucVu(float heSoChucVu) {
 			this->heSoChucVu = heSoChucVu;

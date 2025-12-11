@@ -97,6 +97,7 @@ class GiangVien:public CanBo {
 	public:
 		//constructor
 		GiangVien() {
+			CanBo(),
 			donVi = "";
 			heSoLuong = 0;
 			phuCap = 0;
