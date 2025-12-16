@@ -20,6 +20,12 @@ class CanBo{
 			donVi = "Cuc Y Te";
 			heSoLuong = 3.0;
 		}
+		CanBo(string maCanBo,string hoTen,string donVi,float heSoLuong) {
+      this -> maCanBo = maCanBo;
+			this->hoTen = hoTen;
+			this->donVi = donVi;
+			this->heSoLuong = heSoLuong;
+		}
 		
 		//getters
 		string getMaCanBo() {
@@ -36,16 +42,16 @@ class CanBo{
 		}
 		
 		//setters
-		string setMaCanBo(string maCanBo) {
+		void setMaCanBo(string maCanBo) {
 			this -> maCanBo = maCanBo;
 		}
-		string setHoTen(string hoTen) {
+		void setHoTen(string hoTen) {
 			this -> hoTen = hoTen;
 		}
-		string setDonVi(string donVi) {
+		void setDonVi(string donVi) {
 			this -> donVi = donVi;
 		}
-		float setHeSoLuong(float heSoLuong) {
+		void setHeSoLuong(float heSoLuong) {
 			this -> heSoLuong = heSoLuong;
 		}
 		
@@ -107,11 +113,20 @@ class CanBoGiangDay:public CanBo {
 		float heSoChucVu;
 		int namBatDauCongTac;
 	public:
+	  //constructor
+		CanBoGiangDay(float heSoChucVu,int namBatDauCongTac,string maCanBo,string hoTen,string donVi,float heSoLuong):CanBo(maCanBo,hoTen,donVi,heSoLuong) {
+			this->heSoChucVu = heSoChucVu;
+		  this->namBatDauCongTac = namBatDauCongTac;
+		}
+		CanBoGiangDay():CanBo() {
+			heSoChucVu = 4.0;
+			namBatDauCongTac = 2023;
+		}
 		//setters
-		float setHeSoChucVu(float heSoChucVu) {
+		void setHeSoChucVu(float heSoChucVu) {
 			this->heSoChucVu = heSoChucVu;
 		}
-		int setNamBatDauCongTac(float namBatDauCongTac) {
+		void setNamBatDauCongTac(float namBatDauCongTac) {
 			this->namBatDauCongTac = namBatDauCongTac;
 		}
 		//getters
@@ -120,11 +135,6 @@ class CanBoGiangDay:public CanBo {
 		}
 		int getNamBatDauCongTac() {
 			return namBatDauCongTac;
-		}
-		//constructor
-		CanBoGiangDay() {
-			heSoChucVu = 4.0;
-			namBatDauCongTac = 2023;
 		}
 		//destructor
 		~CanBoGiangDay() {}
