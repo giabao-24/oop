@@ -108,29 +108,28 @@ class dienThoai:public Hang {
         }
 		//output4
 		void output() override {
-			Hang::output();
-		  cout << ",Mau dien thoai: " << mauDienThoai << ",Hang san xuat: " << hangSanXuat << ",So luong: "
-		  << Hang::get_soLuong() << ",Gia ban" << Hang::get_giaBan() << ",Thoi gian bao hanh: " << thoiGianBaoHanh <<  endl;
+			cout << "Mau dien thoai " << endl;
+			cout << mauDienThoai << endl;
+			cout << "Hang san xuat " << endl;
+			cout << hangSanXuat << endl;
+			cout << "So luong" << endl;
+			cout << Hang::get_soLuong() << endl;
+			cout << "Gia ban" << endl;
+			cout << Hang::get_giaBan() << endl;
+			cout << "Thoi gian bao hang" << endl;
+			cout << thoiGianBaoHanh << endl;
 		}
 		//input
 		void input() override{
+			Hang::input();
 			cin.ignore();
 			cout << "Nhap mau dien thoai" << endl;
 			getline(cin,mauDienThoai);
 			cout << "Nhap hang san xuat" << endl;
 			getline(cin,hangSanXuat);
-			cout << "So luong " << endl;
-			cout << get_soLuong();
-			cout << "Gia ban " << endl;
-			cout << get_giaBan();
 			cout << "Thoi gian bao hanh" << endl;
 			cin >> thoiGianBaoHanh;
 		} 
-		//yeu cau 2
-		void display2() {
-		 long long tong_gia_tri = Hang::tongGiaTri();
-	    	cout << "Ten hang: " << hangSanXuat << ",Tong gia tri " << tong_gia_tri << endl;
-		}
 };
 int main() {
 	vector<dienThoai>ve;
