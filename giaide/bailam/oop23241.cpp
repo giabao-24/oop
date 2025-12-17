@@ -116,7 +116,7 @@ class dienThoai:public Hang {
 			cout << Hang::get_soLuong() << endl;
 			cout << "Gia ban" << endl;
 			cout << Hang::get_giaBan() << endl;
-			cout << "Thoi gian bao hang" << endl;
+			cout << "Thoi gian bao hanh" << endl;
 			cout << thoiGianBaoHanh << endl;
 		}
 		//input
@@ -135,15 +135,7 @@ int main() {
 	vector<dienThoai>ve;
 	dienThoai x;
   //yeu cau 1
-    int n;
-	/*	Hang(string ma_hang,long long so_luong,long long gia_ban) {
-			this->maHang = ma_hang;
-			this->soLuong = so_luong;
-			this->giaBan = gia_ban;
-		} */
-	Hang("H01",50,50000);
-	Hang().output();
-	
+    int n;	
 	cout << "Nhap n" << endl;
 	cin >> n;
 	for(int i = 1;i <= n;i++) {
@@ -152,6 +144,7 @@ int main() {
 	}
   
   //map yeu cau 2
+  cout << "Tong gia tri cua tung hang dien thoai " << endl;
   map<string,long long> tongTheoHang;
   for(size_t i = 0;i < ve.size();i++) {
   	tongTheoHang[ve[i].get_hangSanXuat()] += ve[i].tongGiaTri();
@@ -160,12 +153,6 @@ int main() {
   	cout << "Ten hang: " << a.first << " Tong tien hang: " << a.second << endl;
   }
   
- //yeu cau 2
-   /*cout << "Tong gia tri cua hang dien thoai" << endl;
-	for(size_t i = 0;i < ve.size();i++) {
-		ve[i].display2();
-	} Sai logic*/
-	
  //yeu cau 3
    int max = 0;
    for(size_t i = 0;i < ve.size();i++) {
@@ -179,16 +166,14 @@ int main() {
    	  	  ve[i].output();
 		 }
    }
-  // Trong hàm main
 
    cout << "Danh sach giam dan theo gia ban" << endl;
 
    // operator to compare the price is called(decreasing)
    sort(ve.begin(),ve.end());
 
-   // In danh sách đã sắp xếp
    for(size_t i = 0; i < ve.size(); i++) {
-    ve[i].output(); // Dùng hàm output đã sửa đúng
+    ve[i].output(); 
 	}
 	
 	return 0;
