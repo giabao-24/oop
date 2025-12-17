@@ -114,12 +114,15 @@ class dienThoai:public Hang {
 		}
 		//input
 		void input() override{
-			Hang::input();
 			cin.ignore();
 			cout << "Nhap mau dien thoai" << endl;
 			getline(cin,mauDienThoai);
 			cout << "Nhap hang san xuat" << endl;
 			getline(cin,hangSanXuat);
+			cout << "So luong " << endl;
+			cout << get_soLuong();
+			cout << "Gia ban " << endl;
+			cout << get_giaBan();
 			cout << "Thoi gian bao hanh" << endl;
 			cin >> thoiGianBaoHanh;
 		} 
