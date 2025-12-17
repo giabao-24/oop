@@ -168,7 +168,7 @@ int main() {
 		cout << endl;
 		}
 	}
-	printf("Cac laptop duoc su dung lau nhat (%d nam):\n",max_use);
+	printf("Cac laptop duoc su dung lau nhat (nam):\n",max_use);
 	string str;
 	getline(cin,str);
 	for(size_t i = 0;i < ve.size();) {

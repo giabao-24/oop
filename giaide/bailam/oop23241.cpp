@@ -77,7 +77,7 @@ class dienThoai:public Hang {
 			this->hangSanXuat = hang_san_xuat;
 			this->thoiGianBaoHanh = thoi_gian_bao_hanh;
 		}
-		dienThoai() {
+		dienThoai():Hang() {
 			mauDienThoai = "SamSung Galaxy S5 Pro";
 			hangSanXuat = "SamSung";
 			thoiGianBaoHanh = 10;
