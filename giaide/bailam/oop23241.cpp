@@ -67,10 +67,6 @@ class dienThoai:public Hang {
 		string hangSanXuat;
 		int thoiGianBaoHanh;
 	public:
-		//toan tu tai boi
-		friend bool operator > (dienThoai x,dienThoai y) {
-			return x.get_giaBan() > y.get_giaBan();
-		}
 		//constructor
 		dienThoai(string mau_dien_thoai,string hang_san_xuat,int thoi_gian_bao_hanh,string ma_hang,long long so_luong,long long gia_ban):Hang(ma_hang,so_luong,gia_ban) {
 			this->mauDienThoai = mau_dien_thoai;
