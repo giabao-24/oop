@@ -117,5 +117,5 @@ int main() {
       ve[i].xuat();
     }
    }
-  return 0;
+  return 0; //close
 }
